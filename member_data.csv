@@ -1,0 +1,11 @@
+ID,FirstName,LastName,Age,Type,BaseFee,PerformanceRating,TrainerFlag
+1,Abishek,Shah,26,Regular,50,85,
+2,Chhetij,Gurung,24,Regular,45,70,
+3,Roshan,Khatri,25,Premium,80,92,Y
+4,Priyanshi,Saini,22,Regular,40,35,
+5,Shah,Abishek,27,Premium,85,88,N
+6,Gurung,Chhetij,29,Regular,55,60,
+7,Khatri,Roshan,35,Premium,90,95,Y
+8,KP,Oli,28,Regular,48,50,
+9,Prachanda,Lopez,32,Regular,52,30,
+10,Shere,Deuba,26,Premium,75,82,N
